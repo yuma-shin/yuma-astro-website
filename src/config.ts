@@ -23,6 +23,7 @@ export const siteConfig: SiteConfig = {
     enable: true, // Display the table of contents on the right side of the post
     depth: 3, // Maximum heading depth to show in the table, from 1 to 3
   },
+  generateOgImages: true, // Generate Open Graph images for posts if no custom image is set
   favicon: [
     // Leave this array empty to use the default favicon
     // {
@@ -31,11 +32,13 @@ export const siteConfig: SiteConfig = {
     //   sizes: '32x32',              // (Optional) Size of the favicon, set only if you have favicons of different sizes
     // }
   ],
+  /*
   siteOGImage: {
     enable: true,
     src: "/demo-opengraph.png",
   },
   postOGImageDynamic: true,
+  */
 };
 
 export const navBarConfig: NavBarConfig = {

@@ -25,13 +25,8 @@ export type SiteConfig = {
     enable: boolean;
     depth: 1 | 2 | 3;
   };
-
+  generateOgImages: boolean;
   favicon: Favicon[];
-  siteOGImage: {
-    enable: boolean;
-    src: string;
-  };
-  postOGImageDynamic: boolean;
 };
 
 export type Favicon = {
