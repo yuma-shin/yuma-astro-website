@@ -50,8 +50,7 @@ let ogImageUrl: string | undefined;
 if (siteConfig.generateOgImages && postSlug) {
   ogImageUrl = new URL(`/og/${postSlug}.png`, Astro.site).toString();
 } else if (siteConfig.banner.enable && siteConfig.banner.src) {
-  ogImageUrl = new URL(url(siteConfig.banner.src), Astro.site).toString();
-} else {
+  //ogImageUrl = new URL(url(siteConfig.banner.src), Astro.site).toString();
   ogImageUrl = new URL(`/demo-opengraph.png`, Astro.site).toString();
 }
 
